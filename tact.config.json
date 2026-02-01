@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/tact-lang/tact/main/schemas/configSchema.json",
+  "projects": [
+    {
+      "name": "jetton",
+      "path": "./contracts/jetton_master.tact",
+      "output": "./output",
+      "options": {
+        "debug": true,
+        "external": true,
+        "ipfsAbiGetter": false,
+        "interfacesGetter": true
+      }
+    }
+  ]
+}
